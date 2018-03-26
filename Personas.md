@@ -1,3 +1,3 @@
-h1. Lista de Personas
+# Lista de Personas
 * Dono de casa
 * 
